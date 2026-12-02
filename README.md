@@ -1,4 +1,4 @@
-# Pong em C# (Windows Forms + POO + Threads)
+# Pong em C# (Windows Forms)
 
 Trabalho prático de Programação Orientada a Objetos — UNIFESP.
 
